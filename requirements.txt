@@ -1,0 +1,14 @@
+pygame-ce>=2.4.0
+
+numpy>=1.26.0
+noise>=1.2.2
+pymunk>=6.6.0
+PyTMX>=3.32
+pyscroll>=2.1.0
+pytweening>=1.2.0
+loguru>=0.7.0
+psutil>=5.9.0
+screeninfo>=0.8.1
+attrs>=23.1.0
+rich>=13.0.0
+Pillow>=10.0.0
